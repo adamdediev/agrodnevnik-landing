@@ -1,0 +1,1 @@
+function e(e){return e?(e.length>1?e.replace(/\/+$/,``):e)===`/welcome`:!1}function t(){return`https://agrobloknot.com/`}function n(){return!0}export{n,t as r,e as t};
