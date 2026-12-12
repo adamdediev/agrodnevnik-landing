@@ -1,0 +1,1 @@
+function e(e){return e?(e.length>1?e.replace(/\/+$/,``):e)===`/home`:!1}var t={top:`top`,about:`about`,join:`join`,agronom:`agronom`,farmer:`farmer`,why:`why`,how:`how`,faq:`faq`,apply:`apply`},n=e=>`#${e}`;export{t as n,e as r,n as t};
